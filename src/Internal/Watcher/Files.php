@@ -2,10 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Thesis\HotReload\Internal;
+namespace Thesis\HotReload\Internal\Watcher;
 
 use Thesis\Async\Channel;
 use Thesis\Async\Group;
+use Thesis\HotReload\Internal\Watcher;
 use Time\Duration;
 use function Thesis\Async\delay;
 use function Thesis\Async\now;
@@ -16,7 +17,7 @@ use const Thesis\Time\ZERO_DURATION;
 /**
  * @internal
  */
-final class FileWatcher implements Watcher
+final class Files implements Watcher
 {
     /**
      * @var array<array-key, string>
